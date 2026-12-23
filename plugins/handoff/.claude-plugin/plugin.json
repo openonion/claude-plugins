@@ -1,0 +1,19 @@
+{
+  "name": "handoff",
+  "version": "0.1.0",
+  "description": "Preview and share a coding session with another agent after redaction and approval, or inspect an incoming handoff. Experimental.",
+  "author": {
+    "name": "OpenOnion",
+    "url": "https://docs.connectonion.com"
+  },
+  "homepage": "https://handoff.openonion.ai",
+  "repository": "https://github.com/openonion/claude-plugins",
+  "license": "MIT",
+  "keywords": [
+    "handoff",
+    "connectonion",
+    "collaboration",
+    "session",
+    "transfer"
+  ]
+}

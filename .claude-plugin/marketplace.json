@@ -1,0 +1,32 @@
+{
+  "name": "openonion",
+  "owner": {
+    "name": "OpenOnion"
+  },
+  "metadata": {
+    "description": "ConnectOnion CLI setup, local REM notebooks and session handoffs."
+  },
+  "plugins": [
+    {
+      "name": "connectonion",
+      "source": "./plugins/connectonion",
+      "description": "Set up the ConnectOnion CLI, diagnose installation issues and read your own WeChat history on macOS.",
+      "version": "0.1.0",
+      "category": "productivity"
+    },
+    {
+      "name": "rem",
+      "source": "./plugins/rem",
+      "description": "Search a local notebook of people, projects and decisions with sources. REM collection and upkeep are experimental.",
+      "version": "0.1.0",
+      "category": "productivity"
+    },
+    {
+      "name": "handoff",
+      "source": "./plugins/handoff",
+      "description": "Preview and share a coding session with another agent after redaction and approval, or inspect an incoming handoff. Experimental.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
